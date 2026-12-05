@@ -1,0 +1,4 @@
+numpy>=1.24
+ipywidgets>=8.0
+notebook>=7.0
+ipykernel>=6.25
